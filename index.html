@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+    <!-- Header fijo con Bootstrap -->
+    <nav class="navbar navbar-expand-lg bg-info fixed-top shadow">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#inicio">Airbnb</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#inicio">Inicio</a>
+            </li>
+            <li class="nav-item dropdown">
+              <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Dropdown
+              </a>
+              <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#carrusel">Sobre nosotros</a></li>
+                <li><hr class="dropdown-divider"></li>
+                <li><a class="dropdown-item" href="#footer">Contacto</a></li>
+              </ul>
+            </li>
+          </ul>
+          <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+            <button class="btn btn-outline-success" type="submit">Search</button>
+          </form>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Espacio para compensar el header fijo -->
+    <div style="height: 70px;"></div>
+
+    <!-- Sección imagen y preguntas -->
+    <div id="inicio" class="container-fluid mt-4">
+      <div class="row">
+        <!-- Imagen lado izquierdo -->
+        <div class="col-md-6 d-flex align-items-center justify-content-center">
+          <img src="https://a0.muscache.com/im/pictures/miso/Hosting-934107436946646535/original/1e1a09e2-be7d-4d0c-a40b-2a2d3d46d6d4.jpeg?im_w=720" alt="Ejemplo" class="img-fluid rounded shadow" style="max-height:400px;">
+        </div>
+        <!-- Acordeón lado derecho -->
+        <div class="col-md-6">
+          <div class="accordion" id="preguntasAccordion">
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="pregunta1">
+                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta1" aria-expanded="true" aria-controls="respuesta1">
+                  ¿Qué servicios ofrece Airbnb?
+                </button>
+              </h2>
+              <div id="respuesta1" class="accordion-collapse collapse show" aria-labelledby="pregunta1" data-bs-parent="#preguntasAccordion">
+                <div class="accordion-body">
+                  Airbnb ofrece alojamiento, experiencias y alquileres vacacionales en todo el mundo.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="pregunta2">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta2" aria-expanded="false" aria-controls="respuesta2">
+                  ¿Cómo puedo reservar?
+                </button>
+              </h2>
+              <div id="respuesta2" class="accordion-collapse collapse" aria-labelledby="pregunta2" data-bs-parent="#preguntasAccordion">
+                <div class="accordion-body">
+                  Puedes reservar directamente en la plataforma de Airbnb siguiendo los pasos indicados.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="pregunta3">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta3" aria-expanded="false" aria-controls="respuesta3">
+                  ¿Es seguro usar Airbnb?
+                </button>
+              </h2>
+              <div id="respuesta3" class="accordion-collapse collapse" aria-labelledby="pregunta3" data-bs-parent="#preguntasAccordion">
+                <div class="accordion-body">
+                  Sí, Airbnb cuenta con medidas de seguridad y protección para anfitriones y huéspedes.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="pregunta4">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta4" aria-expanded="false" aria-controls="respuesta4">
+                  ¿Qué métodos de pago acepta Airbnb?
+                </button>
+              </h2>
+              <div id="respuesta4" class="accordion-collapse collapse" aria-labelledby="pregunta4" data-bs-parent="#preguntasAccordion">
+                <div class="accordion-body">
+                  Airbnb acepta tarjetas de crédito, débito y otros métodos de pago según el país y la moneda.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="pregunta5">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta5" aria-expanded="false" aria-controls="respuesta5">
+                  ¿Puedo cancelar una reserva en Airbnb?
+                </button>
+              </h2>
+              <div id="respuesta5" class="accordion-collapse collapse" aria-labelledby="pregunta5" data-bs-parent="#preguntasAccordion">
+                <div class="accordion-body">
+                  Sí, puedes cancelar una reserva siguiendo la política de cancelación establecida por el anfitrión.
+                </div>
+              </div>
+            </div>
+            <div class="accordion-item">
+              <h2 class="accordion-header" id="pregunta6">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta6" aria-expanded="false" aria-controls="respuesta6">
+                  ¿Cómo contacto al anfitrión?
+                </button>
+              </h2>
+              <div id="respuesta6" class="accordion-collapse collapse" aria-labelledby="pregunta6" data-bs-parent="#preguntasAccordion">
+                <div class="accordion-body">
+                  Puedes contactar al anfitrión a través del sistema de mensajería de Airbnb una vez realizada la reserva.
+                </div>
+              </div>
+            </div>
+            <!-- <div class="accordion-item">
+              <h2 class="accordion-header" id="pregunta7">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#respuesta7" aria-expanded="false" aria-controls="respuesta7">
+                  ¿Qué debo hacer si tengo un problema durante mi estancia?
+                </button>
+              </h2>
+              <div id="respuesta7" class="accordion-collapse collapse" aria-labelledby="pregunta7" data-bs-parent="#preguntasAccordion">
+                <div class="accordion-body">
+                  Debes comunicarte con el anfitrión o con el soporte de Airbnb para recibir ayuda y resolver cualquier inconveniente.
+                </div> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Espacio arriba del carrusel -->
+    <div style="height: 16px;"></div>
+    <!-- Carrusel de fotos Airbnb y clientes felices centrado con fondo claro tipo acordeón seleccionado -->
+    <div id="carrusel" class="container-fluid py-5" style="background-color: #f8f9fa;">
+      <div class="row justify-content-center">
+        <div class="col-lg-8">
+          <div id="airbnbCarrusel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#airbnbCarrusel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Airbnb 1"></button>
+              <button type="button" data-bs-target="#airbnbCarrusel" data-bs-slide-to="1" aria-label="Airbnb 2"></button>
+              <button type="button" data-bs-target="#airbnbCarrusel" data-bs-slide-to="2" aria-label="Clientes felices 1"></button>
+              <button type="button" data-bs-target="#airbnbCarrusel" data-bs-slide-to="3" aria-label="Clientes felices 2"></button>
+            </div>
+            <div class="carousel-inner rounded shadow">
+              <div class="carousel-item active" data-bs-interval="2000">
+                <img src="https://a0.muscache.com/im/pictures/85064917-1c88-46ab-95df-f05372c50eb5.jpg?im_w=720" class="d-block w-100" alt="Airbnb 1">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Airbnb Medellín</h5>
+                  <p>Hermoso apartamento en el corazón de la ciudad.</p>
+                </div>
+              </div>
+              <div class="carousel-item" data-bs-interval="3000">
+                <img src="https://a0.muscache.com/im/pictures/miso/Hosting-764677744761053245/original/19313860-fa11-4a39-aaa9-b39c2295191b.jpeg" class="d-block w-100" alt="Airbnb 2">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Airbnb Cartagena</h5>
+                  <p>Vista al mar y ambiente relajante.</p>
+                </div>
+              </div>
+              <div class="carousel-item" data-bs-interval="1500">
+                <img src="https://news.airbnb.com/wp-content/uploads/sites/4/2021/01/Airbnb_Familias-no%CC%81madas-1.jpg?resize=1024,683" class="d-block w-100" alt="Clientes felices 1">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Clientes felices</h5>
+                  <p>Familias disfrutando de su estadía.</p>
+                </div>
+              </div>
+              <div class="carousel-item" data-bs-interval="2500">
+                <img src="https://news.airbnb.com/wp-content/uploads/sites/4/2019/08/featuredImage_190813.jpg?w=2000" class="d-block w-100" alt="Clientes felices 2">
+                <div class="carousel-caption d-none d-md-block">
+                  <h5>Clientes felices</h5>
+                  <p>Momentos inolvidables en nuestros Airbnb.</p>
+                </div>
+              </div>
+            </div>
+            <!-- Sin controles de navegación -->
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Footer con id para contacto -->
+    <footer id="footer" class="bg-info text-white text-center py-4 mt-5">
+      <div class="container">
+        <p class="mb-1">Desarrollado por <strong>Maira Alejandra David</strong></p>
+        <p class="mb-1">Contacto: <a href="tel:3205560180" class="text-white text-decoration-underline">3205560180</a></p>
+        <p class="mb-0">Año: 2025</p>
+        <div class="mt-2">
+          <span class="fw-bold">¡Gracias por visitar nuestra página!</span>
+        </div>
+      </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>
